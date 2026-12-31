@@ -1,0 +1,55 @@
+media:
+  input: assets/uploads
+  output: /assets/uploads
+
+content:
+  - name: products
+    label: Products / 产品管理
+    type: collection
+    path: content/products
+    filename: "{primary}.json"
+    format: json
+    view:
+      fields: [name_en, name_zh, category, model, published]
+      primary: name_en
+      sort: [sort_order, name_en]
+    fields:
+      - name: name_en
+        label: Product name (English)
+        type: string
+        required: true
+      - name: name_zh
+        label: 产品名称（中文）
+        type: string
+      - name: category
+        label: Category / 产品分类
+        type: select
+        options:
+          values:
+            - LED Headlights
+            - HID Xenon
+            - Projector Lens
+            - Angel Eyes
+            - Ambient Lighting
+      - name: model
+        label: Model / 型号
+        type: string
+      - name: image
+        label: Main image / 产品主图
+        type: image
+      - name: description_en
+        label: Description (English)
+        type: text
+      - name: description_zh
+        label: 产品介绍（中文）
+        type: text
+      - name: specifications
+        label: Specifications / 产品参数
+        type: text
+      - name: published
+        label: Publish on website / 是否展示
+        type: boolean
+        default: true
+      - name: sort_order
+        label: Sort order / 排序
+        type: number

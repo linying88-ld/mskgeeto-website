@@ -1,0 +1,12 @@
+{
+  "name_en": "LED Headlight Series",
+  "name_zh": "LED汽车大灯系列",
+  "category": "LED Headlights",
+  "model": "Add your model number",
+  "image": "",
+  "description_en": "Add your product description and key selling points here.",
+  "description_zh": "请在后台填写产品介绍和主要卖点。",
+  "specifications": "Add wattage, voltage, color temperature and other specifications.",
+  "published": false,
+  "sort_order": 1
+}
